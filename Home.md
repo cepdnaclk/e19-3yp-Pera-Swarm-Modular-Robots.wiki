@@ -29,7 +29,7 @@
 
 ## Table of Contents
 
-1. [Introduction](#1-introduction)
+1. [Introduction](./Introduction)
 2. [System Architecture](#2-system-architecture)
 3. [Hardware Design](#3-hardware-design)
    - 3.1 [Base Module](#31-base-module)
