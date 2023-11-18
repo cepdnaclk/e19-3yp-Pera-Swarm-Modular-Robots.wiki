@@ -1,10 +1,20 @@
+<style>
+@media print {
+    /* Define your print styles here */
+    .page-break { page-break-before: always; }
+}
+</style>
+
 # PeraSwarm Modular Robot Technical Design Manual
 
 ## Document Information
 
 - **Document Title:** Technical Design Manual
 - **Document Version:** 1.0
-- **Date:** [Insert Date]
+- **Date:** [TODO: update the launching date]
+
+<div class="page-break"></div>
+
 
 ## Table of Contents
 
