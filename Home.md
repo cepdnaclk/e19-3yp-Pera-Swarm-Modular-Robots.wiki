@@ -1,19 +1,30 @@
-<style>
-@media print {
-    /* Define your print styles here */
-    .page-break { page-break-before: always; }
-}
-</style>
 
-# PeraSwarm Modular Robot Technical Design Manual
+
+
+
+
+
+
+
+#     Technical Design Manual
+
+
+##     Pera Swarm Nodular Robots
+
+
+
+
+
+
+
+
+
+
+
 
 ## Document Information
-
-- **Document Title:** Technical Design Manual
-- **Document Version:** 1.0
-- **Date:** [TODO: update the launching date]
-
-<div class="page-break"></div>
+- **Document Version**: 1.0
+- **Date**: [TODO: update the launching date]
 
 
 ## Table of Contents
@@ -172,7 +183,3 @@ Define technical terms and acronyms used in the document.
 Provide a list of references, including documents, articles, and resources used in the design process.
 
 ---
-
-<div align="center">
-  <p>Feel free to ⭐️ this repository if you find it helpful! 🚀</p>
-</div>
