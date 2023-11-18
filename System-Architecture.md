@@ -1,3 +1,3 @@
 
-Describe the high-level architecture of the PeraSwarm Modular Robot system, including key components and their interactions.
+- Describe the high-level architecture of the PeraSwarm Modular Robot system, including key components and their interactions.
 ---
