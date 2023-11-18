@@ -17,4 +17,6 @@ List and describe the sensors integrated into the robot for environmental awaren
 ### 3.5 Actuators
 
 Explain the actuation mechanisms, such as wheels and other moving parts.
+
+
 ---
