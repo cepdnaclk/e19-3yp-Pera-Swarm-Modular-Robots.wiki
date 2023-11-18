@@ -6,10 +6,7 @@
 
 
 
-#     Technical Design Manual
-
-
-##     Pera Swarm Nodular Robots
+#     Technical Design Manual: Pera Swarm Nodular Robots
 
 
 
